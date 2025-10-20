@@ -1,5 +1,6 @@
 
 import dotenv from 'dotenv'
+import {connectDB} from './books-app/config/db.js'
 import express from 'express'
 
 dotenv.config();
