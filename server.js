@@ -6,7 +6,6 @@ import bookRoutes from './books-app/routes/bookRoutes.js'
 import authorRoutes from './books-app/routes/authorRoutes.js'
 import genreRoutes from './books-app/routes/genreRoutes.js'
 
-
 dotenv.config();
 connectDB();
 
